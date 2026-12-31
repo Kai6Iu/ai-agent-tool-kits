@@ -1,0 +1,23 @@
+{
+  "name": "kai6iu-ai-agent-tool-kits",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "description": "Zero-dependency OpenAI Function Calling, Anthropic Claude Tool Use, Vercel AI SDK & LangChain tool definitions for 30 live B2B/Finance/Web/SEO/Security endpoints.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "openai-tools",
+    "anthropic-tools",
+    "claude-tool-use",
+    "ai-agents",
+    "langchain",
+    "vercel-ai-sdk",
+    "mcp",
+    "rapidapi",
+    "sec-edgar",
+    "url-to-markdown"
+  ]
+}
